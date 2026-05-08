@@ -107,8 +107,8 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
   resultado: {
-    marginTop: 31,
-    backgroundColor: '#fff',
+    marginTop: 32,
+    backgroundColor: '#ffff',
     borderRadius: 8,
     padding: 16,
     borderLeftWidth: 4,
